@@ -25,4 +25,9 @@ public abstract class Producto {
         return categoria() + " " + nombre;
     }
 
+    @Override
+    public String toString() {
+        return nombre + "   $" + String.format("%,.0f", precio);
+    }
+
 }
